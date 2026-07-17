@@ -1,0 +1,214 @@
+/* =========================================================
+   style.css - Simple, clean, "eco" themed styling
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f2f7f3;
+    margin: 0;
+    color: #223224;
+}
+
+/* ---------- Navigation bar ---------- */
+nav {
+    background: #2e7d32;
+    padding: 16px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+nav .brand {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav .links a {
+    color: #e8f5e9;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 15px;
+}
+
+nav .links a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Layout ---------- */
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+h1, h2 {
+    color: #1b5e20;
+}
+
+/* ---------- Stat cards on dashboard ---------- */
+.stats {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.stat-box {
+    flex: 1;
+    min-width: 160px;
+    background: #e8f5e9;
+    border-left: 5px solid #2e7d32;
+    border-radius: 8px;
+    padding: 18px;
+    text-align: center;
+}
+
+.stat-box .number {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1b5e20;
+}
+
+.stat-box .label {
+    font-size: 14px;
+    color: #4b644d;
+}
+
+/* ---------- Tables ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 14px;
+}
+
+th {
+    background: #2e7d32;
+    color: white;
+}
+
+tr:hover {
+    background: #f1f8f1;
+}
+
+/* ---------- Forms ---------- */
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+input[type=text], input[type=email], input[type=number], input[type=date], select {
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid #c8d6c9;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #2e7d32;
+}
+
+.error-text {
+    color: #c62828;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    display: inline-block;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #256428;
+}
+
+.btn-small {
+    padding: 5px 12px;
+    font-size: 13px;
+}
+
+.btn-edit {
+    background: #f9a825;
+}
+.btn-edit:hover {
+    background: #dd9200;
+}
+
+.btn-delete {
+    background: #c62828;
+}
+.btn-delete:hover {
+    background: #a01f1f;
+}
+
+.top-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* ---------- Alerts ---------- */
+.alert {
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.alert-success {
+    background: #e6f4ea;
+    color: #1b5e20;
+    border: 1px solid #b7dfb9;
+}
+
+.alert-error {
+    background: #fdecea;
+    color: #611a15;
+    border: 1px solid #f5c2c0;
+}
+
+.badge {
+    background: #2e7d32;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+}
